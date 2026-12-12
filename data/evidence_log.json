@@ -1,0 +1,1141 @@
+[
+  {
+    "log_entry_id": "ev_1796757910701_rhop",
+    "record_id": "uc_google_985ea3e7010b",
+    "original_text_snapshot": "worst experience started with first day of buying native m3 pro neither they responding nor giving right information waiting for 5 days to be installed my RO everyday they rescheduled my installation then how can I expect they will give unconditional warranty for 3 years",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=0bbef852-245d-41f9-b2af-e0c6f1571ecf",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Appliance Repair",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Appliance Repair",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.701Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Appliance Repair",
+          "behavioural_theme": "Post-Service Quality & Rework",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.701Z",
+    "updated_at": "2026-12-08T19:25:10.701Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910670_x27u",
+    "record_id": "uc_google_f82193a7c26f",
+    "original_text_snapshot": "I booked a carpenter from an urban company on 18 Sept 26. but he didn't visit home. and closed the work. I complained many times but didn't respond by the customer care representative. Rs 600/-paid in advance is still pending. company is doing fraud with costumer. fraud 🤥🤥.",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=c592820a-d62d-4c4c-8d5b-374e88000380",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Other Core Services",
+      "behavioural_theme": "Trust, Safety & Technician Verification",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Other Core Services",
+      "behavioural_theme": "Trust, Safety & Technician Verification",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.670Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Other Core Services",
+          "behavioural_theme": "Trust, Safety & Technician Verification",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.670Z",
+    "updated_at": "2026-12-08T19:25:10.670Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910644_xyi1",
+    "record_id": "uc_google_5eea893b7555",
+    "original_text_snapshot": "Urban company service is very worst. Don't buy any product through the urban company's app or website. My Native m2 pro water purifier is not working after installation and technician is coming from moon .There is no customer care number to call, and it’s impossible to get in touch with them. They book a technician every day who neither answers calls nor shows up, causing the appointme.My 20k money has gone to waste. if you want to purchase native ro then please go for Flipkart or amazon.",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=a4f59479-4ac3-47ba-991f-da4fdced977c",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Appliance Repair",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Appliance Repair",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.644Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Appliance Repair",
+          "behavioural_theme": "Customer Support & Resolution Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.644Z",
+    "updated_at": "2026-12-08T19:25:10.644Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910621_txfw",
+    "record_id": "uc_apple__250a8f56cabb",
+    "original_text_snapshot": "Help. She came in time & did the work to my satisfaction.",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.621Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "positive",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "General Service Experience",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.621Z",
+    "updated_at": "2026-12-08T19:25:10.621Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910597_5e28",
+    "record_id": "uc_apple__e476b185cae9",
+    "original_text_snapshot": "Customer. Excellent service by her and all work got completed",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.597Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "positive",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "General Service Experience",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.597Z",
+    "updated_at": "2026-12-08T19:25:10.597Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910572_bylu",
+    "record_id": "uc_apple__f795342b5534",
+    "original_text_snapshot": "Hire proper responsible staff. Last month booked for my daughter early morning but the person didn’t come & no proper follow up done  😩\nToday again morning booked but suddenly they rescheduled my booking to another time without informing 🤯\nLast year too in Feb the person didn’t not come & I got a msg that customer was not available so refund done with certain amount not refunded 😡\nVery bad policy \nI really trusted them since covid , now it’s time to find local salon or try another app 🤞",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Salon & Beauty Services",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "local_provider",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Salon & Beauty Services",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "local_provider",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.572Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Salon & Beauty Services",
+          "behavioural_theme": "Post-Service Quality & Rework",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "local_provider",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.572Z",
+    "updated_at": "2026-12-08T19:25:10.572Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910546_16ii",
+    "record_id": "uc_apple__d31b1339de8b",
+    "original_text_snapshot": "Urban Company Services. Urban Company has made managing everyday home upkeep so much easier and more reliable. Whether I’ve booked help for sweeping and mopping, quick electrical fixes, light carpentry, or washing machine repairs, the process has been smooth and convenient. Having dependable home services available under one roof saves a lot of time and stress, and it’s reassuring to have a platform I can turn to whenever small household tasks or repairs pop up",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "Electrical Services",
+      "behavioural_theme": "Consistent Execution & Repeat Satisfaction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "positive",
+      "service_category": "Electrical Services",
+      "behavioural_theme": "Consistent Execution & Repeat Satisfaction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.546Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "positive",
+          "service_category": "Electrical Services",
+          "behavioural_theme": "Consistent Execution & Repeat Satisfaction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.546Z",
+    "updated_at": "2026-12-08T19:25:10.546Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910521_2uat",
+    "record_id": "uc_apple__2c4363235111",
+    "original_text_snapshot": "Regarding helping assistant. In TV installations a guy need a other support I think you guys should send two people for such specific works because we can’t provide assistant to your service man for tv and AC installation..",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.521Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "AC Servicing & Repair",
+          "behavioural_theme": "Customer Support & Resolution Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.521Z",
+    "updated_at": "2026-12-08T19:25:10.521Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910497_2562",
+    "record_id": "uc_apple__bd4ae5b480dd",
+    "original_text_snapshot": "Glitch. Such an irritating app .. The app always shows wrong address when booking address is different. And then they dont even pay full refund.. what do they want me to go at wrong address and get the massage done .",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Salon & Beauty Services",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Salon & Beauty Services",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.497Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Salon & Beauty Services",
+          "behavioural_theme": "Customer Support & Resolution Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.497Z",
+    "updated_at": "2026-12-08T19:25:10.497Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910472_hy7s",
+    "record_id": "uc_apple__b01210504fef",
+    "original_text_snapshot": "Always top notch services for any category. Urban company is the best, maybe little more transparency in AC category will help build the trust further",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Trust, Safety & Technician Verification",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "positive",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Trust, Safety & Technician Verification",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.472Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "positive",
+          "service_category": "AC Servicing & Repair",
+          "behavioural_theme": "Trust, Safety & Technician Verification",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.472Z",
+    "updated_at": "2026-12-08T19:25:10.472Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910449_9akm",
+    "record_id": "uc_apple__be303beee345",
+    "original_text_snapshot": "Hidden charges. very bad at the time of booking you show particular amount and when we confirm you show us increased total amount why this hide and seek game with the customer supposing if other charges are there like govt taxes you should show them the total amount before customer pays the amount, why don’t you be fair in your business and which is highly objectionable",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Billing Transparency & Surprise Add-ons",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Billing Transparency & Surprise Add-ons",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.449Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "Billing Transparency & Surprise Add-ons",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.449Z",
+    "updated_at": "2026-12-08T19:25:10.449Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910425_cz2q",
+    "record_id": "uc_apple__165487bdcffb",
+    "original_text_snapshot": "Used to be great, has turned into overpriced slop.. At some point in time, UC used to be a reliable app. You could get actual professionals who knew what they were doing. There was always a premium versus what you had to pay hiring local people — but it was worth it in the past. \n\nNow, it has become an ordering service for unreliable, completely unprofessional workers whose only purpose is to cheat you out of your hard earned money. \n\nPlease do book a service if you want to spend a thousand bucks without having to show anything for it.",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "mixed",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Local Provider & Community Alternatives",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "local_provider",
+      "ai_confidence": 0.72,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "mixed",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Local Provider & Community Alternatives",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "local_provider",
+      "reviewer_notes": ""
+    },
+    "validation_status": "validated_agreed",
+    "agreement": {
+      "overall_agreed": true,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": []
+    },
+    "correction_reason": "Human reviewer confirmed AI prediction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.425Z",
+        "actor": "PM / Research Analyst",
+        "action": "validated_agreed",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "mixed",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "Local Provider & Community Alternatives",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "local_provider",
+          "reviewer_notes": ""
+        },
+        "reason": "Initial human validation label recorded."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.425Z",
+    "updated_at": "2026-12-08T19:25:10.425Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910402_x394",
+    "record_id": "uc_google_eb56251fa940",
+    "original_text_snapshot": "Based on the experience, the professional cleaner was amazing yet, the customer service are really not that supportive and they really need long time to understand the situation, no arabic speaker unfortunately. And there is no direct number to speak to a human, all is AI based which makes it harder to make them understand the issue.",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=5f6bc141-d844-4daf-852e-d7df12f25dd9",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "mixed",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "direct_technician_bypass",
+      "ai_confidence": 0.74,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "mixed",
+      "service_category": "Cleaning Services",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Praised professional cleaner while criticizing AI-only customer support."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": false,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "service_category"
+      ]
+    },
+    "correction_reason": "AI left service_category as UNKNOWN despite explicit mention of professional cleaner; corrected to Cleaning Services.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.402Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "mixed",
+          "service_category": "Cleaning Services",
+          "behavioural_theme": "Customer Support & Resolution Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Praised professional cleaner while criticizing AI-only customer support."
+        },
+        "reason": "AI left service_category as UNKNOWN despite explicit mention of professional cleaner; corrected to Cleaning Services."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.402Z",
+    "updated_at": "2026-12-08T19:25:10.402Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910376_6tj7",
+    "record_id": "uc_google_2dc2c0afaa03",
+    "original_text_snapshot": "Service quality degraded. Pest control was done by UC and in a month again cockroaches appeared. When I raised for it they only put hit drops. If this have to do then why do I chooses UC. Waste of money, pathetic experience.",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=33168c78-63f7-4b65-a6de-70648fbed2fc",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "Pest Control",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Pest Control",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Cockroaches returned within a month; follow-up rework felt inadequate."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "AI defaulted to General Service Experience; text explicitly describes post-service pest recurrence and rework dissatisfaction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.376Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Pest Control",
+          "behavioural_theme": "Post-Service Quality & Rework",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Cockroaches returned within a month; follow-up rework felt inadequate."
+        },
+        "reason": "AI defaulted to General Service Experience; text explicitly describes post-service pest recurrence and rework dissatisfaction."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.376Z",
+    "updated_at": "2026-12-08T19:25:10.376Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910353_7loq",
+    "record_id": "uc_google_af7c00e757d2",
+    "original_text_snapshot": "urban company bahut froad company company ko bulane ke bad technician froad karte Hain AC mein gas rahata Hai tabhi bolate gas nahin Hai company bolati hai kya company jyada Paisa leti Hai bolati Tum jitna customer Ko lootana Hai loot lo yah training hota hai to usmein bataya jata hai ki ham tumse Paisa le rahe hain to tum bhi log customer se aur yah log technician aur company donon mile rahte hain froad karte Hain humko bhi sikha rahe the humne kam Hi chhod Diya Hai Ham bhi technician hai lekin",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=15e1edd7-0cf0-4595-889e-400d891a6cee",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Cancellation & Slot Reliability",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "AC Servicing & Repair",
+      "behavioural_theme": "Billing Transparency & Surprise Add-ons",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Hinglish review alleging false AC gas refill upsell by technician."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "AI assigned Cancellation & Slot Reliability; actual complaint is false AC gas-refill upsell and billing trust.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.353Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "AC Servicing & Repair",
+          "behavioural_theme": "Billing Transparency & Surprise Add-ons",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Hinglish review alleging false AC gas refill upsell by technician."
+        },
+        "reason": "AI assigned Cancellation & Slot Reliability; actual complaint is false AC gas-refill upsell and billing trust."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.353Z",
+    "updated_at": "2026-12-08T19:25:10.353Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910329_sgdi",
+    "record_id": "uc_google_5a8c2abf5d4a",
+    "original_text_snapshot": "urban company instant help is very helpful in budget-friendly",
+    "original_source_url": "https://play.google.com/store/apps/details?id=com.urbanclap.urbanclap&reviewId=3cfa418a-b91f-4e88-9593-69f396744943",
+    "source_platform": "google_play_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Local Provider & Community Alternatives",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "positive",
+      "service_category": "InstaHelp (Excluded)",
+      "behavioural_theme": "General Service Experience",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Refers to Urban Company Instant Help (InstaHelp cohort) and budget-friendly pricing."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": false,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "service_category",
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "AI matched budget-friendly to Local Provider theme and missed InstaHelp (Excluded) cohort classification.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.329Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "positive",
+          "service_category": "InstaHelp (Excluded)",
+          "behavioural_theme": "General Service Experience",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Refers to Urban Company Instant Help (InstaHelp cohort) and budget-friendly pricing."
+        },
+        "reason": "AI matched budget-friendly to Local Provider theme and missed InstaHelp (Excluded) cohort classification."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.329Z",
+    "updated_at": "2026-12-08T19:25:10.329Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910306_95ja",
+    "record_id": "uc_apple__762259bfa82f",
+    "original_text_snapshot": "Complete nonsense App and Compnay both .. This app is completely disappointing and makes no sense. You repeatedly explain that the actual water reading is 220, but the AI keeps insisting that the app is showing 90 and that the water is good for health.\n\nThe bigger concern is that once you purchase the product, you are left dealing only with AI. There is no proper human support or meaningful response to customer concerns.\n\nI would strongly advise everyone not to buy this product. They simply don’t listen to what customers are saying. It is a one-way communication system where the app’s AI has the final word, regardless of the actual issue being reported.",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "REPEAT_CONFIRMED",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "Appliance Repair",
+      "behavioural_theme": "Customer Support & Resolution Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Water purifier TDS reading dispute with AI support chatbot."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": false,
+        "behavioural_theme": true,
+        "repeat_booking_evidence": false
+      },
+      "disagreement_fields": [
+        "service_category",
+        "repeat_booking_evidence"
+      ]
+    },
+    "correction_reason": "AI misclassified repeatedly explain to support bot as REPEAT_CONFIRMED and missed Appliance Repair (water purifier) category.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.305Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "Appliance Repair",
+          "behavioural_theme": "Customer Support & Resolution Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Water purifier TDS reading dispute with AI support chatbot."
+        },
+        "reason": "AI misclassified repeatedly explain to support bot as REPEAT_CONFIRMED and missed Appliance Repair (water purifier) category."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.305Z",
+    "updated_at": "2026-12-08T19:25:10.305Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910279_t81l",
+    "record_id": "uc_apple__fba52a6e5aaa",
+    "original_text_snapshot": "Not so friendly hi. Complicated for elderly to review and pay",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Local Provider & Community Alternatives",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "App Booking & UX Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Complaint about payment/review UI usability for elderly users."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "AI false-positive matched substring friend inside friendly; corrected theme to App Booking & UX Friction.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.279Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "App Booking & UX Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Complaint about payment/review UI usability for elderly users."
+        },
+        "reason": "AI false-positive matched substring friend inside friendly; corrected theme to App Booking & UX Friction."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.279Z",
+    "updated_at": "2026-12-08T19:25:10.279Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910252_ei4c",
+    "record_id": "uc_apple__b525fbdcd5d6",
+    "original_text_snapshot": "Incomplete selection choice. Unable get complete service",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "positive",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Post-Service Quality & Rework",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "App Booking & UX Friction",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "4-star rating conflicts with negative text about incomplete selection choice."
+    },
+    "validation_status": "corrected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": false,
+        "service_category": true,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "sentiment",
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "AI predicted positive sentiment from 4-star rating; verbatim text reports inability to complete service selection.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.252Z",
+        "actor": "PM / Research Analyst",
+        "action": "corrected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "App Booking & UX Friction",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "4-star rating conflicts with negative text about incomplete selection choice."
+        },
+        "reason": "AI predicted positive sentiment from 4-star rating; verbatim text reports inability to complete service selection."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.252Z",
+    "updated_at": "2026-12-08T19:25:10.252Z"
+  },
+  {
+    "log_entry_id": "ev_1796757910211_e13q",
+    "record_id": "uc_apple__2d99946986ff",
+    "original_text_snapshot": "Bad Experience. We booked intercity 24 hr before coming. they booked now we have travelled whole night to udaipur airport & when we reached, they cancelled, from last 2 hours no cab frok uber we are able to book from udaipur airport to ahmedabad or other city. They timely donot respond. Uber donot able to connect us , not able to connect or call driver. Worst experience.",
+    "original_source_url": "https://itunes.apple.com/in/review?id=1032480595&type=Purple%20Software",
+    "source_platform": "apple_app_store",
+    "data_classification": "GENUINE",
+    "original_ai_prediction": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Cancellation & Slot Reliability",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "ai_confidence": 0.86,
+      "model_version": "uc_rule_engine_v1"
+    },
+    "human_label": {
+      "sentiment": "negative",
+      "service_category": "UNKNOWN",
+      "behavioural_theme": "Out-of-Scope / Wrong App Review (Uber)",
+      "repeat_booking_evidence": "UNKNOWN",
+      "alternative_provider_behaviour": "UNKNOWN",
+      "reviewer_notes": "Reviewer complains about Uber intercity cab at Udaipur airport; mistakenly posted on Urban Company listing."
+    },
+    "validation_status": "rejected",
+    "agreement": {
+      "overall_agreed": false,
+      "field_agreements": {
+        "sentiment": true,
+        "service_category": true,
+        "behavioural_theme": false,
+        "repeat_booking_evidence": true
+      },
+      "disagreement_fields": [
+        "behavioural_theme"
+      ]
+    },
+    "correction_reason": "Rejected AI classification: text describes an Uber airport cab cancellation, not an Urban Company home service booking.",
+    "correction_history": [
+      {
+        "timestamp": "2026-12-08T19:25:10.209Z",
+        "actor": "PM / Research Analyst",
+        "action": "rejected",
+        "previous_label": null,
+        "new_label": {
+          "sentiment": "negative",
+          "service_category": "UNKNOWN",
+          "behavioural_theme": "Out-of-Scope / Wrong App Review (Uber)",
+          "repeat_booking_evidence": "UNKNOWN",
+          "alternative_provider_behaviour": "UNKNOWN",
+          "reviewer_notes": "Reviewer complains about Uber intercity cab at Udaipur airport; mistakenly posted on Urban Company listing."
+        },
+        "reason": "Rejected AI classification: text describes an Uber airport cab cancellation, not an Urban Company home service booking."
+      }
+    ],
+    "labeled_at": "2026-12-08T19:25:10.209Z",
+    "updated_at": "2026-12-08T19:25:10.209Z"
+  }
+]

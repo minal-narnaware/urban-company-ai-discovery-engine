@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables & local secrets
+.env
+.env.local
+.env.*.local
+server/config.local.json
+keys.txt
+
+# Runtime backups & logs (keep structured research data controlled)
+data/backups/*.json
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

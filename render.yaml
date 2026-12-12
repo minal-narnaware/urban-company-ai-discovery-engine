@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: urban-company-discovery-engine
+    runtime: node
+    plan: starter
+    buildCommand: npm install && npm run build
+    startCommand: npm run server
+    healthCheckPath: /health
+    disk:
+      name: uc-discovery-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 3001
+      - key: DATA_DIR
+        value: /var/data
